@@ -1,4 +1,6 @@
-## docker-compose
+## Docker compose
+
+docker-compose.yml
 
     web:
       image: uboot/stromx-web
