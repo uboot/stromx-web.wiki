@@ -1,6 +1,6 @@
 # Settings
 
-Dockerfile
+Dockerfile of stromx-settings:
 
     FROM ubuntu:14.04
     MAINTAINER xxx yyy <xxx.yyy@acme.com>
@@ -13,7 +13,7 @@ Dockerfile
 
 # Docker compose
 
-docker-compose.yml
+docker-compose.yml:
 
     web:
       image: uboot/stromx-web:0.1.x
