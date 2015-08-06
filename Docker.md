@@ -1,3 +1,16 @@
+# Settings
+
+Dockerfile
+
+    FROM ubuntu:14.04
+    MAINTAINER xxx yyy <xxx.yyy@acme.com>
+
+    ADD stromx.conf certificate.cer privatekey.key /etc/stromx/
+    VOLUME /etc/stromx
+
+    CMD /bin/bash
+
+
 # Docker compose
 
 docker-compose.yml
