@@ -1,15 +1,10 @@
 # Settings
 
-Dockerfile of stromx-settings:
+Contents of `stromx-settings`:
 
-    FROM ubuntu:14.04
-    MAINTAINER xxx yyy <xxx.yyy@acme.com>
-
-    ADD stromx.conf certificate.cer privatekey.key /etc/stromx/
-    VOLUME /etc/stromx
-
-    CMD /bin/bash
-
+    certificate.cer
+    privatekey.key
+    stromx.conf
 
 # Docker compose
 
@@ -18,14 +13,11 @@ docker-compose.yml:
     web:
       image: uboot/stromx-web:0.1.x
       ports:
-      - 80:8080
-      - 443:8443
-      volumes_from:
-      - settings
+       - 80:8080
+       - 443:8443
+      volumes:
+       - stromx-settings:/etc/stromx:ro 
       restart: always
-
-    settings:
-      build: stromx-settings 
 
 # Restart container
 
